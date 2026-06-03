@@ -1,0 +1,12 @@
+.env
+wallets.json
+proxies.txt
+progress_multi.json
+bot_multi.log
+bot.log
+auto_runner.log
+__pycache__/
+*.pyc
+.brv/
+venv/
+start.sh
